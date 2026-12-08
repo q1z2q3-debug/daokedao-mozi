@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 非攻上 · 论式图</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 论式图　MOZI</div>
+    <h1>非攻上 · 论式图</h1>
+    <div class="sub">MZ017　卷三 兼爱非攻　论说体（级差）｜非史事，为篇内论证之结构</div>
+  </div>
+<div class="meta"><div><b>体</b><span>论说（三篇异本·上篇）</span></div><div><b>段</b><span>六段</span></div><div><b>法</b><span>立尺—四级级差—落大—数之推—譬之断</span></div><div><b>底本</b><span>孙诒让《墨子间诂》</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>立尺：亏人自利者不义</h2><span class="when">立尺</span></div>
+  <div class="scene">
+    <p>先设一事：入人园圃，窃其桃李。</p>
+    <p>「众闻则非之，上为政者得则罚之」——舆论之非与国法之罚并举，此墨子的双重制裁。</p>
+    <p>一句立尺：「以亏人自利也。」四字定标准，全篇由此量下去。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「此何也？以亏人自利也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>立尺</b>义之判准化为「亏人」与否；尺既定，则凡亏人者皆可量其深浅。</div>
+  <div class="src"><b>史源</b>《墨子·非攻上》首段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>级一：攘犬豕鸡豚</h2><span class="when">级差 · 一</span></div>
+  <div class="scene">
+    <p>所窃之物渐大：桃李（植物）→ 犬豕鸡豚（小家畜）。</p>
+    <p>「其不义又甚入人园圃窃桃李。」</p>
+    <p>理由一句，六字：「亏人愈多，其不仁兹甚，罪益厚。」</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「以亏人愈多，其不仁兹甚，罪益厚。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>级一</b>此六字，全篇凡四见；四次重复，是教学式的写法——宁可重复，不肯含蓄。</div>
+  <div class="src"><b>史源</b>《墨子·非攻上》第二段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>级二、级三：取牛马，杀不辜夺衣裘</h2><span class="when">级差 · 二</span></div>
+  <div class="scene">
+    <p>入人栏厩、取人牛马——大畜，又甚于小家畜。</p>
+    <p>杀不辜人、夺其衣裘、取其戈剑——不止取物，且杀无罪之人。</p>
+    <p>四级之物：果、小家畜、大畜、人身之物；其值渐增，其罪渐重，理由始终同一句。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「苟亏人愈多，其不仁兹甚矣，罪益厚。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>级二三级</b>读者被带着走完四级，第五级已不容他不认——此即「同构的重复」之力。</div>
+  <div class="src"><b>史源</b>《墨子·非攻上》第三、四段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>落大：攻国为大不义</h2><span class="when">落大 · 本</span></div>
+  <div class="scene">
+    <p>对这些小者，天下君子皆知非之；对最大者——攻国——却「弗知非，从而誉之，谓之义」。</p>
+    <p>三层错：不知非 → 反誉之 → 谓之义。</p>
+    <p>一句反问收：「此可谓知义与不义之别乎？」「别」字最重：非不知义，是不知义与不义之别。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「今至大为不义攻国，则弗知非，从而誉之，谓之义。此可谓知义与不义之别乎？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>落大</b>小恶易见，大恶难见；大恶有「名」——攻国者称雄主，其事书为义战。名掩盖了量。</div>
+  <div class="src"><b>史源</b>《墨子·非攻上》第五段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>数之推：杀一人一死罪</h2><span class="when">数之推</span></div>
+  <div class="scene">
+    <p>杀一人，一死罪；杀十人，十重不义，十死罪；杀百人，百重不义，百死罪。</p>
+    <p>推而至攻国——杀人数万，而谓之义。</p>
+    <p>更狠一击：「情不知其不义也，故书其言以遗后世；若知其不义也，夫奚说书其不义以遗后世哉？」</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「若知其不义也，夫奚说书其不义以遗后世哉？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>数之推</b>此书最见「文献批判」意识：记载即立场——书写，正是「确信」的证据。</div>
+  <div class="src"><b>史源</b>《墨子·非攻上》第六段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>譬之断：黑白甘苦</h2><span class="when">譬之断</span></div>
+  <div class="scene">
+    <p>少见黑曰黑，多见黑曰白——则此人不知黑白之辨。</p>
+    <p>少尝苦曰苦，多尝苦曰甘——则此人不知甘苦之辨。</p>
+    <p>今小为非则知非之，大为非攻国则不知非——「是以知天下之君子也，辩义与不义之乱也」。不说你坏，只说你不能辨。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「是以知天下之君子也，辩义与不义之乱也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>譬之断</b>把人品问题还原为能力问题：此为全书最冷的一句判词，亦最不容辩解。</div>
+  <div class="src"><b>史源</b>《墨子·非攻上》末段</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 六段之序</div><div class="tl-track"><div class="tl-item"><em>立尺</em><span>亏人自利</span></div><div class="tl-item"><em>级一</em><span>犬豕鸡豚</span></div><div class="tl-item"><em>级二</em><span>牛马</span></div><div class="tl-item"><em>级三</em><span>杀不辜夺衣裘</span></div><div class="tl-item"><em>落大</em><span>攻国谓之义</span></div><div class="tl-item"><em>譬</em><span>黑白甘苦</span></div></div></div>
+<div class="after"><b>余波</b><p>此篇是先秦最接近「逻辑演示」的文章之一：其力不在辞，在同构的重复——同一句式，只换对象，结论自明。而其所短亦在此：义若只是「亏人之量」，则无以判「量之外的是非」；「攻国」之罪，其要在「攻」（伐无罪），不在「多」。此一短，须待下篇「攻／诛」之辨而后补。</p></div>
+<div class="howto"><b>读法</b><ol><li>先看「以亏人自利也」四字：全篇之尺。</li><li>再看四级：果→小家畜→大畜→人身之物，其值渐增，其罪渐重。</li><li>三看「亏人愈多，其不仁兹甚」六字凡四见：宁重复，不含蓄。</li><li>四看落大：小恶易见，大恶有名——名掩盖量。</li><li>五看黑白甘苦：不责其心，只责其辨。</li></ol></div>
+  <div class="foot">本书按：上篇最早出——不引古、不言守，只以级差立论；「书其言以遗后世」一句，为极早的文献批判意识。　润泽说 道可道之墨子 · MZ017</div>
+</div>
+</body>
+</html>
