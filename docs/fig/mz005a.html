@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 七患 · 论式图</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 论式图　MOZI</div>
+    <h1>七患 · 论式图</h1>
+    <div class="sub">MZ005　卷一 立说　论说体｜非史事，为篇内论证之结构</div>
+  </div>
+<div class="meta"><div><b>体</b><span>论说（条列体）</span></div><div><b>段</b><span>六段</span></div><div><b>法</b><span>列目 · 之以史</span></div><div><b>底本</b><span>孙诒让《墨子间诂》</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>列目：国有七患</h2><span class="when">列目</span></div>
+  <div class="scene">
+    <p>七条，各以「一患也」至「七患也」收：城不守而治宫室；边国至境四邻莫救；民力尽于无用、财宝虚于待客；仕者持禄、臣慑不敢拂；自以为圣智而不问事；所信不忠、所忠不信；菽粟不足、赏罚失灵。</p>
+    <p>七条自「工程错置」起，至「粮储破产」终：由外而内、由显而隐、由缓而急。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「国有七患。七患者何？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>列目</b>不发议论，先开清单——清单即论证：七条并列，其序即其理。</div>
+  <div class="src"><b>史源</b>《墨子·七患》首段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>下断：居国必无社稷</h2><span class="when">断</span></div>
+  <div class="scene">
+    <p>两句对举，一句断国，一句断城：「以七患居国，必无社稷；以七患守城，敌至国倾。」</p>
+    <p>再补一句「七患之所当，国必有殃」——七患无论落在哪一条，国皆有殃。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「以七患居国，必无社稷；以七患守城，敌至国倾。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>断</b>以「必无」「必倾」封死，不留转圜余地；此为墨家断语之常法。</div>
+  <div class="src"><b>史源</b>《墨子·七患》首段末</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>转食：五谷五级与损禄五等</h2><span class="when">转 · 粮政</span></div>
+  <div class="scene">
+    <p>由政病转粮政：「五谷者，民之所仰也，君之所以为养也。」民无仰则君无养。</p>
+    <p>五谷不收分五级：馑、旱、凶、馈、饥；损禄分五等：减五分之一至尽无禄。</p>
+    <p>灾有轻重，则共担有等差——古代最早成体系的荒政减俸表之一。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「一谷不收谓之馑，二谷不收谓之旱，三谷不收谓之凶，四谷不收谓之馈，五谷不收谓之饥。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>转</b>由「政」入「粮」，全篇重心一转；此段最见墨家「可操作」的一面。</div>
+  <div class="src"><b>史源</b>《墨子·七患》第二段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>指源：极赏无功，府库虚耗</h2><span class="when">指源</span></div>
+  <div class="scene">
+    <p>四个「以」字句：极赏赐无功；虚府库备车马衣裘奇怪；苦役徒治宫室观乐；百姓苦劳而君弗恤。</p>
+    <p>「此皆足以为患于国」——四者非七患之外的第八患，而是七患的「成因」。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「百姓苦其劳，而君弗恤，此皆足以为患于国。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>指源</b>七患是「症」，此段是「因」；由症及因，清单才有用。</div>
+  <div class="src"><b>史源</b>《墨子·七患》第三段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>证史：桀纣有富贵而无备</h2><span class="when">证 · 本</span></div>
+  <div class="scene">
+    <p>桀无待汤之备故放，纣无待武王之备故杀。</p>
+    <p>「桀纣贵为天子，富有天下，然而皆灭亡于百里之君者，何也？有富贵而不为备也。」</p>
+    <p>此句把「富贵」与「安全」分开：富不等于安，安须有备。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「有富贵而不为备也。故曰：备者，国之重也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>证</b>以两个亡国之君反证「备」之不可无；例极硬，理极简。</div>
+  <div class="src"><b>史源</b>《墨子·七患》第四段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>收：食兵城三具与国备</h2><span class="when">结</span></div>
+  <div class="scene">
+    <p>三具：食者国之宝，兵者国之爪，城者所以自守。</p>
+    <p>再分「常」与「暴」：常役修城则民劳而不伤，常征收赋则民费而不病；民所苦者，苦于厚作敛。</p>
+    <p>终引《周书》：国无三年之食者，国非其国也——此之谓国备。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「食者，国之宝也；兵者，国之爪也；城者，所以自守也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>结</b>由「备」收于「三年之食」，把抽象之「备」落成一个可数的标准：三年。</div>
+  <div class="src"><b>史源</b>《墨子·七患》末段；《周书》语</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 六段之序</div><div class="tl-track"><div class="tl-item"><em>列目</em><span>七患</span></div><div class="tl-item"><em>断</em><span>必无社稷</span></div><div class="tl-item"><em>转</em><span>五谷五级</span></div><div class="tl-item"><em>指源</em><span>极赏无功</span></div><div class="tl-item"><em>证</em><span>桀纣无备</span></div><div class="tl-item"><em>结</em><span>三年之食</span></div></div></div>
+<div class="after"><b>余波</b><p>此图所标「列目—断—转—指源—证—结」，非墨子自标，乃本书依篇内文气追标。全篇最可注意者，是它把「亡国」拆成了七条可数的病，再拆成四个可查的因，最后落成一个可验的数：三年之食。先秦论政之文，少有如此「可操作」者。</p></div>
+<div class="howto"><b>读法</b><ol><li>先看七患之序：由工程错置到粮储破产，其序即其理。</li><li>再看两句断语：居国必无社稷／守城敌至国倾——一内一外，封死退路。</li><li>三看五级损禄：灾有轻重则共担有等差，这是荒政的算法。</li><li>四看「指源」四句：七患是症，此四者是因。</li><li>五看末句「三年之食」：抽象的「备」，落成一个可数的标准。</li></ol></div>
+  <div class="foot">本书按：七患一篇，不谈心性，只数病目——墨家之「工程性」，此篇最显。　润泽说 道可道之墨子 · MZ005</div>
+</div>
+</body>
+</html>
