@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 非乐上 · 论式图</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 论式图　MOZI</div>
+    <h1>非乐上 · 论式图</h1>
+    <div class="sub">MZ027　卷四 节用天志　论说体（算账之体）｜非史事，为篇内论证之结构</div>
+  </div>
+<div class="meta"><div><b>体</b><span>论说（三篇存一·上篇）</span></div><div><b>段</b><span>六段</span></div><div><b>式</b><span>总公式—自我限定—三患之秤—三笔账—断</span></div><div><b>底本</b><span>孙诒让《墨子间诂》</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>总公式：兴利除害，利人即为</h2><span class="when">一段 · 公式</span></div>
+  <div class="scene">
+    <p>「仁之事者，必务求兴天下之利，除天下之害」。</p>
+    <p>「利人乎，即为；不利人乎，即止」——十字判据，简截无可再简。</p>
+    <p>「若以此亏夺民衣食之财，仁者弗为也」——此句留了一个口子：乐若「不亏夺」，墨子未必非之。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「利人乎，即为；不利人乎，即止。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>公式</b>一切主张皆从此出：不问好不好听，只问兴利还是除害。</div>
+  <div class="src"><b>史源</b>《墨子·非乐上》首段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>自我限定：非以钟鼓为不乐</h2><span class="when">二段 · 自限</span></div>
+  <div class="scene">
+    <p>「非以大钟鸣鼓琴瑟竽笙之声以为不乐也」——四句「非以……为不」，一一自限。</p>
+    <p>「虽身知其安也，口知其甘也，目知其美也，耳知其乐也」——墨子承认自己也知道好听。</p>
+    <p>此为全书最诚实的一句自白，亦为其立论之险：既承认美，所非者只能是费与废。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「虽身知其安也，口知其甘也，目知其美也，耳知其乐也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>自限</b>他知道人家会说「你不懂美」，故先自认——此篇对反对者之口实，早有清楚的估计。</div>
+  <div class="src"><b>史源</b>《墨子·非乐上》第二段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>检验：上考圣王，下度万民</h2><span class="when">三段 · 检验</span></div>
+  <div class="scene">
+    <p>「上考之不中圣王之事，下度之不中万民之利」。</p>
+    <p>一标在古（圣王），一标在今（万民）——双标并下，方成公论之形。</p>
+    <p>二标皆不合，故曰「为乐非也」。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「上考之不中圣王之事，下度之不中万民之利。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>检验</b>与《非攻》《节葬》同一格式：双标，非一己好恶之非。</div>
+  <div class="src"><b>史源</b>《墨子·非乐上》第三段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>秤：三患并立，钟鼓不能当衣食</h2><span class="when">四段 · 秤</span></div>
+  <div class="scene">
+    <p>「民有三患：饥者不得食，寒者不得衣，劳者不得息。三者，民之巨患也」。</p>
+    <p>「撞巨钟、击鸣鼓、弹琴瑟、吹竽笙而扬干戚，民衣食之财，将安可得乎？」</p>
+    <p>「即我以为未必然也」——五个字，把反问落成实断。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「民衣食之财，将安可得乎？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>秤</b>此秤称一切：凡不能减此三患者，皆为无用；加重此三者，皆为害。</div>
+  <div class="src"><b>史源</b>《墨子·非乐上》第四段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>账：造乐之费、养乐之费、听乐之废</h2><span class="when">五段 · 账</span></div>
+  <div class="scene">
+    <p>造乐：厚措敛乎万民，暴夺民衣食之财，以为钟鼓琴瑟。</p>
+    <p>养乐：乐工不耕不织，而食必粱肉、衣必文绣。</p>
+    <p>听乐：王公不能听狱治政，农夫不能耕稼，妇人不能纺绩——四类人废业。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「废丈夫耕稼树艺之时，废妇人纺绩织纴之事。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>账</b>三笔之中，「废」最重：费是一次性的，废是持续的——故他要禁的不是一场乐，是一套制度。</div>
+  <div class="src"><b>史源</b>《墨子·非乐上》第五至七段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>断：为乐非也；当在乐之为物</h2><span class="when">六段 · 断</span></div>
+  <div class="scene">
+    <p>「为乐非也」——四复其语，一断到底。</p>
+    <p>「当在乐之为物，将不可不禁而止也」——「乐之为物」四字，为全篇之界碑。</p>
+    <p>所非者：器之费、人之费、时之废；所未非者：声音之感人。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「当在乐之为物，将不可不禁而止也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>断</b>后世讥墨子「不懂音乐」者，多略此四字——越过界碑说话。而其「断」确过刚，本书不讳。</div>
+  <div class="src"><b>史源</b>《墨子·非乐上》末段</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 六段之序</div><div class="tl-track"><div class="tl-item"><em>公式</em><span>利人即为</span></div><div class="tl-item"><em>自限</em><span>亦知其为美</span></div><div class="tl-item"><em>检验</em><span>圣王与万民</span></div><div class="tl-item"><em>秤</em><span>民有三患</span></div><div class="tl-item"><em>账</em><span>费与废</span></div><div class="tl-item"><em>断</em><span>乐之为物</span></div></div></div>
+<div class="after"><b>余波</b><p>此图与《节用》二图合看：节用是原则，非乐是案例——乐是「去无用之费」的第一个具体打击对象。而二篇之刚柔不同：节用有「足以则止」之度，非乐一断到底「不可不禁而止」。此其过刚处，本书不讳。</p></div>
+<div class="howto"><b>读法</b><ol><li>先看总公式：利人即为，不利人即止。</li><li>再看自限：墨子承认他也知道好听——所非者是费与废。</li><li>三看双标：上考圣王，下度万民。</li><li>四看秤：饥、寒、劳——钟鼓能当衣食吗。</li><li>五看界碑：乐之为物四字，读《非乐》而不读此，则全篇失准。</li></ol></div>
+  <div class="foot">本书按：本篇为《非乐》三篇仅存之上篇；「虽身知其安」为全书最自反的一段；「乐之为物」为全篇法度；其断过刚，把一个优先级问题断成存废问题。　润泽说 道可道之墨子 · MZ027</div>
+</div>
+</body>
+</html>

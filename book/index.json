@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之墨子",
- "version": "0.1.26",
- "count": 26,
+ "version": "0.1.27",
+ "count": 27,
  "total": 53,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-mozi/main/book/FULL.md",
- "full_bytes": 431832,
- "section_total": 364,
+ "full_bytes": 453827,
+ "section_total": 378,
  "sections": [
   "章旨",
   "原文",
@@ -28,7 +28,7 @@
   "卷一": 7,
   "卷二": 6,
   "卷三": 6,
-  "卷四": 7
+  "卷四": 8
  },
  "chapters": [
   {
@@ -2762,7 +2762,7 @@
    "pian": "卷四",
    "pian_no": 4,
    "zhang_no": 7,
-   "title": "明鬼下",
+   "title": "卷四·明鬼下",
    "section_count": 14,
    "题目": "",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-mozi/main/book/ascii/MZ026.md",
@@ -2777,91 +2777,200 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 409733,
-   "full_end": 431832,
+   "full_end": 431840,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 409755,
-     "end": 411672
+     "start": 409763,
+     "end": 411680
     },
     {
      "no": "二",
      "title": "原文（节选）",
-     "start": 411672,
-     "end": 413785
+     "start": 411680,
+     "end": 413793
     },
     {
      "no": "三",
      "title": "校勘与句读",
-     "start": 413785,
-     "end": 418132
+     "start": 413793,
+     "end": 418140
     },
     {
      "no": "四",
      "title": "字义",
-     "start": 418132,
-     "end": 418782
+     "start": 418140,
+     "end": 418790
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 418782,
-     "end": 420742
+     "start": 418790,
+     "end": 420750
     },
     {
      "no": "六",
      "title": "篇旨与结构",
-     "start": 420742,
-     "end": 422057
+     "start": 420750,
+     "end": 422065
     },
     {
      "no": "七",
      "title": "义理四论与反证",
-     "start": 422057,
-     "end": 424182
+     "start": 422065,
+     "end": 424190
     },
     {
      "no": "八",
      "title": "墨学之辨",
-     "start": 424182,
-     "end": 425398
+     "start": 424190,
+     "end": 425406
     },
     {
      "no": "九",
      "title": "名物与制度",
-     "start": 425398,
-     "end": 426777
+     "start": 425406,
+     "end": 426785
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 426777,
-     "end": 428357
+     "start": 426785,
+     "end": 428365
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 428357,
-     "end": 429112
+     "start": 428365,
+     "end": 429120
     },
     {
      "no": "十二",
      "title": "真伪与晚出",
-     "start": 429112,
-     "end": 430975
+     "start": 429120,
+     "end": 430983
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 430975,
-     "end": 431568
+     "start": 430983,
+     "end": 431576
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 431568,
-     "end": 431832
+     "start": 431576,
+     "end": 431840
+    }
+   ]
+  },
+  {
+   "id": "MZ027",
+   "slug": "mz027",
+   "pian": "卷四",
+   "pian_no": 4,
+   "zhang_no": 8,
+   "title": "非乐上",
+   "section_count": 14,
+   "题目": "",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-mozi/main/book/ascii/MZ027.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-mozi/main/book/ascii/MZ027.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-mozi/ch/mz027.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-mozi/main/docs/ch/mz027.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-mozi/fig/mz027a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-mozi/main/docs/fig/mz027a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-mozi/assets/fig/mz027b-min-yi-shi-zhi-cai-jiang-an-ke-de-hu.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-mozi/main/assets/fig/mz027b-min-yi-shi-zhi-cai-jiang-an-ke-de-hu.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 431840,
+   "full_end": 453827,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 431862,
+     "end": 433868
+    },
+    {
+     "no": "二",
+     "title": "原文（节选）",
+     "start": 433868,
+     "end": 436092
+    },
+    {
+     "no": "三",
+     "title": "校勘与句读",
+     "start": 436092,
+     "end": 440052
+    },
+    {
+     "no": "四",
+     "title": "字义",
+     "start": 440052,
+     "end": 440769
+    },
+    {
+     "no": "五",
+     "title": "今译",
+     "start": 440769,
+     "end": 442759
+    },
+    {
+     "no": "六",
+     "title": "篇旨与结构",
+     "start": 442759,
+     "end": 444145
+    },
+    {
+     "no": "七",
+     "title": "义理四论与反证",
+     "start": 444145,
+     "end": 445894
+    },
+    {
+     "no": "八",
+     "title": "墨学之辨",
+     "start": 445894,
+     "end": 447173
+    },
+    {
+     "no": "九",
+     "title": "名物与制度",
+     "start": 447173,
+     "end": 448554
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 448554,
+     "end": 450286
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 450286,
+     "end": 451159
+    },
+    {
+     "no": "十二",
+     "title": "真伪与晚出",
+     "start": 451159,
+     "end": 452902
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 452902,
+     "end": 453536
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 453536,
+     "end": 453827
     }
    ]
   }
