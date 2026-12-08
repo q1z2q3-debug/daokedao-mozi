@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 节用上 · 论式图</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 论式图　MOZI</div>
+    <h1>节用上 · 论式图</h1>
+    <div class="sub">MZ020　卷四 节用天志　论说体（算账）｜非史事，为篇内论证之结构</div>
+  </div>
+<div class="meta"><div><b>体</b><span>论说（三篇异本·上篇）</span></div><div><b>段</b><span>六段</span></div><div><b>法</b><span>立纲—破途—立术—立准</span></div><div><b>底本</b><span>孙诒让《墨子间诂》</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>立纲：一国可倍，天下可倍</h2><span class="when">纲</span></div>
+  <div class="scene">
+    <p>「圣人为政一国，一国可倍也；大之为政天下，天下可倍也。」</p>
+    <p>「可倍」二字，为全篇之纲：能倍，则有术；有术，则不必取地。</p>
+    <p>二句一纵一横：一国与天下同理——此为墨家「理之可推」的自信。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「圣人为政一国，一国可倍也；大之为政天下，天下可倍也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>纲</b>把「富国」定为可计算之事：非玄谈，是算术。</div>
+  <div class="src"><b>史源</b>《墨子·节用上》首段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>破途：非外取地</h2><span class="when">破</span></div>
+  <div class="scene">
+    <p>「其倍之也，非外取地也。」——先废「取地致富」之路。</p>
+    <p>此句一立，则攻战的经济理由全废，与《非攻中》「计其所得，反不如所丧之多」互证。</p>
+    <p>二篇互证，见墨家之说的一贯。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「其倍之也，非外取地也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>破途</b>不取地而能倍，则「攻」无经济上之理由；此为经济论，亦为反战论。</div>
+  <div class="src"><b>史源</b>《墨子·节用上》首段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>立术：去无用之费</h2><span class="when">术 · 本</span></div>
+  <div class="scene">
+    <p>「因其国家去其无用之费，足以倍之」——就本国之所有，除无用之费，便足以加倍。</p>
+    <p>「去无用之费」五字，为节用之全部技术。</p>
+    <p>此为「以减法致富」：世之言富者多言开源，墨子独言去费。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「因其国家去其无用之费，足以倍之。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>术</b>一国之费十之三四为无用，去之则财自增，不必加赋于民——其理极浅，其效极实。</div>
+  <div class="src"><b>史源</b>《墨子·节用上》第二段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>四费：衣、室、甲兵、舟车</h2><span class="when">四费</span></div>
+  <div class="scene">
+    <p>衣服（覆体）、宫室（居）、甲兵（卫）、舟车（行）——人之四需。</p>
+    <p>「凡为此物者，必以有用为度」——有用则费，无用则止。</p>
+    <p>取此四者，因其为「必需」，故其「过量」最易混为「必需」。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「必以有用为度。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>四费</b>「节用」若只节奢侈品，则无关痛痒；墨子节的是「必需品的过量」——此为最见锋芒处。</div>
+  <div class="src"><b>史源</b>《墨子·节用上》第三段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>立准：加费不加民利则弗为</h2><span class="when">准 · 断</span></div>
+  <div class="scene">
+    <p>「诸加费不加于民利者，圣王弗为。」——二重标准：一为「民利」，一为「相称」。</p>
+    <p>「无用」非「无用之物」，是「无用之费」：物之有用无用，不在物，在「费」与「利」之比。</p>
+    <p>故墨子不禁珠玉，只禁「加费不加利」——此一分极精。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「诸加费不加于民利者，圣王弗为。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>准</b>此句为墨家经济学第一原则，亦为「节用／节葬／非乐」三组之共准。</div>
+  <div class="src"><b>史源</b>《墨子·节用上》末段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>缺：谁判有用无用</h2><span class="when">缺</span></div>
+  <div class="scene">
+    <p>「有用」「无用」由谁判？墨子未答。</p>
+    <p>其隐含之答，是「圣王判之」——即以君之判断为断。</p>
+    <p>此为墨家政治论的一贯偏向：凡事托于「贤君」；与《非攻下》「谁判不义」同一类型之漏。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「圣王弗为。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>缺</b>「弗为」二字比「不为」更硬：非不欲，是断然不为——而「谁断」，仍空着。</div>
+  <div class="src"><b>史源</b>《墨子·节用上》全篇</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 六段之序</div><div class="tl-track"><div class="tl-item"><em>纲</em><span>一国可倍</span></div><div class="tl-item"><em>破</em><span>非外取地</span></div><div class="tl-item"><em>术</em><span>去无用之费</span></div><div class="tl-item"><em>四费</em><span>衣食室车</span></div><div class="tl-item"><em>准</em><span>加费不加利则弗为</span></div><div class="tl-item"><em>缺</em><span>谁判有用</span></div></div></div>
+<div class="after"><b>余波</b><p>此图可与《非攻中》图一对看：非攻中算「战之费」，节用上算「常之费」；一战一常，而算账之法一也。墨家之经济学，其底只有一句：「费」须与「利」相称；不相称，即为废。</p></div>
+<div class="howto"><b>读法</b><ol><li>先看「可倍」二字：把富国定为可计算之事。</li><li>再看「非外取地」：先废「取地致富」，攻战的经济理由即废。</li><li>三看「去无用之费」五字：以减法致富，为全部技术。</li><li>四看四费：皆必需，故其「过量」最难辨——墨子正在此下手。</li><li>五看「诸加费不加于民利者，圣王弗为」：全书最著名标准句之一。</li></ol></div>
+  <div class="foot">本书按：「倍」为夸词，实则「去费则增」；本篇不言「天」，为卷四诸篇中最早出者。　润泽说 道可道之墨子 · MZ020</div>
+</div>
+</body>
+</html>
