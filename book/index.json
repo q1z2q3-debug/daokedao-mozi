@@ -1,12 +1,12 @@
 {
  "book": "润泽说 道可道之墨子",
- "version": "0.1.0",
+ "version": "0.1.1",
  "count": 1,
  "total": 53,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-mozi/main/book/FULL.md",
- "full_bytes": 19084,
+ "full_bytes": 19092,
  "section_total": 14,
  "sections": [
   "章旨",
@@ -34,7 +34,7 @@
    "pian": "卷一",
    "pian_no": 1,
    "zhang_no": 1,
-   "title": "亲士",
+   "title": "卷一·亲士",
    "section_count": 14,
    "题目": "",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-mozi/main/book/ascii/MZ001.md",
@@ -49,91 +49,91 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 958,
-   "full_end": 19084,
+   "full_end": 19092,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 977,
-     "end": 1923
+     "start": 985,
+     "end": 1931
     },
     {
      "no": "二",
      "title": "原文",
-     "start": 1923,
-     "end": 4436
+     "start": 1931,
+     "end": 4444
     },
     {
      "no": "三",
      "title": "校勘与句读",
-     "start": 4436,
-     "end": 6084
+     "start": 4444,
+     "end": 6092
     },
     {
      "no": "四",
      "title": "字义",
-     "start": 6084,
-     "end": 7357
+     "start": 6092,
+     "end": 7365
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 7357,
-     "end": 10314
+     "start": 7365,
+     "end": 10322
     },
     {
      "no": "六",
      "title": "篇旨与结构",
-     "start": 10314,
-     "end": 11373
+     "start": 10322,
+     "end": 11381
     },
     {
      "no": "七",
      "title": "义理四论与反证",
-     "start": 11373,
-     "end": 12974
+     "start": 11381,
+     "end": 12982
     },
     {
      "no": "八",
      "title": "墨学之辨",
-     "start": 12974,
-     "end": 14163
+     "start": 12982,
+     "end": 14171
     },
     {
      "no": "九",
      "title": "名物与制度",
-     "start": 14163,
-     "end": 15009
+     "start": 14171,
+     "end": 15017
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 15009,
-     "end": 15943
+     "start": 15017,
+     "end": 15951
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 15943,
-     "end": 16758
+     "start": 15951,
+     "end": 16766
     },
     {
      "no": "十二",
      "title": "真伪与晚出",
-     "start": 16758,
-     "end": 18344
+     "start": 16766,
+     "end": 18352
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 18344,
-     "end": 18908
+     "start": 18352,
+     "end": 18916
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 18908,
-     "end": 19084
+     "start": 18916,
+     "end": 19092
     }
    ]
   }
