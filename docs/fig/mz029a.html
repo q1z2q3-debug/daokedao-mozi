@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 非命中 · 论式图</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 论式图　MOZI</div>
+    <h1>非命中 · 论式图</h1>
+    <div class="sub">MZ029　卷五 墨经名辩　论说体（溯源之体）｜非史事，为篇内论证之结构</div>
+  </div>
+<div class="meta"><div><b>体</b><span>论说（三篇之中篇）</span></div><div><b>段</b><span>六段</span></div><div><b>式</b><span>场—政证—反覆之验—溯源—归属—断</span></div><div><b>底本</b><span>孙诒让《墨子间诂》</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>场：或以命为有，或以命为亡</h2><span class="when">一段 · 场</span></div>
+  <div class="scene">
+    <p>中篇并提「有」「亡」二说，见论域之扩。</p>
+    <p>上篇只攻「有命」，中篇兼及「无命」之说——其辨已入「两造」。</p>
+    <p>墨子立于其间而辨之：不作高声之断，作「窃观」。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「今天下之土君子，或以命为有，或以命为亡。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>场</b>论辩成熟之迹：不只攻一面，两面俱在，方可称「辨」。</div>
+  <div class="src"><b>史源</b>《墨子·非命中》首段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>政证：发宪布令，明赏罚以劝沮</h2><span class="when">二段 · 政证</span></div>
+  <div class="scene">
+    <p>古者圣王，发宪布令以教诲，明赏罚以劝沮。</p>
+    <p>「若此，则乱者可使治，而危者可使安矣」——「可使」二字极重：不说必治，只说有路。</p>
+    <p>赏罚之设，前提是人可因赏而善、因罚而不恶；若命定，则赏罚为戏。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「乱者可使治，而危者可使安矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>政证</b>此为「不相容论证」：既信圣王设劝沮，则不能信命——你择其一。</div>
+  <div class="src"><b>史源</b>《墨子·非命中》第二段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>反覆之验：治者可乱，乱者可治</h2><span class="when">三段 · 验</span></div>
+  <div class="scene">
+    <p>「昔者之所治，亦尝乱矣；今之所乱，亦尝治矣」。</p>
+    <p>治乱非「定」，是「变」——此比上篇「桀纣汤武」更抽象，亦更普遍。</p>
+    <p>十六字，破「命定」之最简之证。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「昔者之所治，亦尝乱矣；今之所乱，亦尝治矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>验</b>上篇以「史」破命，中篇以「变」破命：变者，非定之证。</div>
+  <div class="src"><b>史源</b>《墨子·非命中》第三段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>溯源：暴王作之，穷人述之</h2><span class="when">四段 · 溯源</span></div>
+  <div class="scene">
+    <p>「我非作之也，昔者暴王作之，穷人述之」。</p>
+    <p>「作」者造之以卸其责，「述」者转述之以安其困——一条责任转移的链。</p>
+    <p>「此皆疑众迟朴」——四字，为《墨子》中最精微的社会观察之一。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「此皆疑众迟朴。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>溯源</b>不问「命是否真」，先问「谁需要它真」：把形上命题还原为利益结构。</div>
+  <div class="src"><b>史源</b>《墨子·非命中》第四段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>归属：出于圣善人，抑或暴不肖人</h2><span class="when">五段 · 归属</span></div>
+  <div class="scene">
+    <p>「不识昔也三代之圣善人与？意亡昔三代之暴不肖人与？」</p>
+    <p>「若以命为暴王作、穷人述，则必非圣善人之言也」。</p>
+    <p>于是「命」在「人」的层面上，已失其权威。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「则必非圣善人之言也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>归属</b>溯源之后，再问归属：此说出于谁——一问之下，其权威自散。</div>
+  <div class="src"><b>史源</b>《墨子·非命中》第五段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>断：上不听治，下不从事</h2><span class="when">六段 · 断</span></div>
+  <div class="scene">
+    <p>「上不听治则刑政乱，下不从事则财用不足」。</p>
+    <p>「命者，暴王所作，穷人所术，非仁者之言也」。</p>
+    <p>与上篇同文而更狠：上篇曰「天下之大害」，本篇曰「非仁者之言」。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「命者，暴王所作，穷人所术，非仁者之言也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>断</b>把「命」从天道贬为人造，从安慰贬为借口——墨子最不客气的一处。</div>
+  <div class="src"><b>史源</b>《墨子·非命中》末段</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 六段之序</div><div class="tl-track"><div class="tl-item"><em>场</em><span>有命／无命</span></div><div class="tl-item"><em>政证</em><span>劝沮之制</span></div><div class="tl-item"><em>验</em><span>治乱相变</span></div><div class="tl-item"><em>溯源</em><span>暴王作·穷人述</span></div><div class="tl-item"><em>归属</em><span>非圣善人之言</span></div><div class="tl-item"><em>断</em><span>非仁者之言</span></div></div></div>
+<div class="after"><b>余波</b><p>此图与上篇图对看：上篇立「怎么验」（三表），本篇问「谁得利」（溯源）。上篇是方法论，本篇是批判术；无三表则溯源无据，无溯源则三表徒具形式。而「以效果判真假」之法，双刃俱在，本书不讳。</p></div>
+<div class="howto"><b>读法</b><ol><li>先看场：有命、无命两造俱在，方可称辨。</li><li>再看政证：劝沮之制与命定不相容。</li><li>三看反覆之验：治者可乱，乱者可治。</li><li>四看溯源：谁最先说、谁在转述。</li><li>五看「疑众迟朴」：让人糊涂、让人发懒，即为有害。</li></ol></div>
+  <div class="foot">本书按：本篇为《非命》三篇之中篇，与上篇多同文而增「溯源」「政证」二层，为中篇后出之迹；「疑众迟朴」为墨家社会批判之最精语；「可使」二字，见墨家不承诺必成、只否认无用。　润泽说 道可道之墨子 · MZ029</div>
+</div>
+</body>
+</html>
