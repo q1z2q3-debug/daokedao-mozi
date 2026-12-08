@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 尚同上 · 论式图</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 论式图　MOZI</div>
+    <h1>尚同上 · 论式图</h1>
+    <div class="sub">MZ011　卷二 尚贤尚同　论说体｜非史事，为篇内论证之结构</div>
+  </div>
+<div class="meta"><div><b>体</b><span>论说（三篇异本·上篇）</span></div><div><b>段</b><span>六段</span></div><div><b>法</b><span>设自然状态→归因→立制</span></div><div><b>底本</b><span>孙诒让《墨子间诂》</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>设境：民始生，未有刑政</h2><span class="when">设境</span></div>
+  <div class="scene">
+    <p>设一个没有政府的状态：不是「人恶」，只是「人异义」。</p>
+    <p>一人一义，二人二义，十人十义；人愈多，所谓义者愈多。</p>
+    <p>于是各以己义为是、以人之义为非——「交相非」。此处五字「盖其语，人异义」，是全篇之根。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「一人则一义，二人则二义，十人则十义。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>设境</b>不设「人性本恶」，只设「义各异」：不必改造人，只须统一义。</div>
+  <div class="src"><b>史源</b>《墨子·尚同上》首段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>三不能：乱不止于争</h2><span class="when">诊断 · 一</span></div>
+  <div class="scene">
+    <p>暴力层：百姓以水火毒药相亏害。</p>
+    <p>经济层：有余力不能以相劳，腐朽余财不以相分。</p>
+    <p>知识层：隐匿良道不以相教。三层并举，一句收之——「天下之乱，若禽兽然」。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「至有余力不能以相劳，腐朽余财不以相分，隐匿良道不以相教。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>三不能</b>墨子知道「不乱」不等于「好」：有余而不共享，亦是乱。此为全篇最深一笔。</div>
+  <div class="src"><b>史源</b>《墨子·尚同上》首段末</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>归因：生于无政长</h2><span class="when">归因</span></div>
+  <div class="scene">
+    <p>「夫明乎天下之所以乱者，生于无政长。」</p>
+    <p>此句一断，决定下文全走「立制」一路，不走「教化」一路。</p>
+    <p>墨子把乱归为「无政长」，不归为「人心坏」：归因的取舍，即处方的取舍。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「夫明乎天下之所以乱者，生于无政长。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>归因</b>不问「君权何来」，而问「若无君长会怎样」——此为政治学的发生论。</div>
+  <div class="src"><b>史源</b>《墨子·尚同上》第二段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>立制：五级补不足</h2><span class="when">立制</span></div>
+  <div class="scene">
+    <p>选贤可者立为天子；天子力不足，立三公；三公分国建诸侯；诸侯立卿之宰；卿之宰立乡长家君。</p>
+    <p>每一级的理由一律是：「以其知力为未足」。</p>
+    <p>这不是「分权」，是「补不足」——其底是「在上者有限」这一承认。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「以其知力为未足独左右天子也，是以分国建诸侯。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>立制</b>若谓天子全知全能，则五级皆为赘设；墨子的制，起于承认有限。</div>
+  <div class="src"><b>史源</b>《墨子·尚同上》第三段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>立官之的：非为富贵游佚</h2><span class="when">立官之的</span></div>
+  <div class="scene">
+    <p>「非特富贵游佚而择之也，将使助治乱刑政也。」</p>
+    <p>「此非欲用说也，唯辩而使助治天明也。」——立官不为取悦，为使之为助。</p>
+    <p>「天明」二字，把政治接到天上：此为卷四《天志》之伏笔。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「此非欲用说也，唯辩而使助治天明也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>立官之的</b>官不是赏赐，是「助」；官不是装饰，是「治天明」。与《尚贤》「非为贤赐，欲其事之成」同一口径。</div>
+  <div class="src"><b>史源</b>《墨子·尚同上》第四段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>转轴：义不同则上下相贼</h2><span class="when">转轴</span></div>
+  <div class="scene">
+    <p>有君长而仍乱，其因何在？墨子答：「则义不同也。」</p>
+    <p>由「无政之乱」（人异义）转入「有政之乱」（义不同）——一转，就把尚同之制逼出来了。</p>
+    <p>故「同」不是单向的压：压出来的同，不是同，是相害的另一种形式。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「为人上而不能治其下？为人下而不能事其上？则是上下相贼也。何故以然？则义不同也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>转轴</b>此三字为全篇转轴，亦为尚同三篇的正题：同须上下同义，非下同于上。</div>
+  <div class="src"><b>史源</b>《墨子·尚同上》末段</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 六段之序</div><div class="tl-track"><div class="tl-item"><em>设境</em><span>人异义</span></div><div class="tl-item"><em>三不能</em><span>力财道不相共享</span></div><div class="tl-item"><em>归因</em><span>生于无政长</span></div><div class="tl-item"><em>立制</em><span>五级补不足</span></div><div class="tl-item"><em>立的</em><span>助治天明</span></div><div class="tl-item"><em>转轴</em><span>义不同则相贼</span></div></div></div>
+<div class="after"><b>余波</b><p>此篇在先秦政治思想中最近「发生论」：不问君权何来，先问无君会怎样；不问人何以乱，先问乱有几层。其五级之制属理想描述，非史制实录——句法完全同构的排比，是墨家文风之证，不是古制之证。</p></div>
+<div class="howto"><b>读法</b><ol><li>先记住「盖其语，人异义」五字：全篇之根。</li><li>再看三不能：暴力、经济、知识三层，墨子把「不互助」也算乱。</li><li>三看「生于无政长」：归因决定处方——故下文只立制，不教化。</li><li>四看五级，每级皆「知力为未足」：制度起于承认有限。</li><li>五看末段「义不同则上下相贼」：压出来的同不是同，是相害的另一种形式。</li></ol></div>
+  <div class="foot">本书按：尚同三篇，上篇最简最整；「天明」一词见《天志》之痕，而词气较弱，可见成文稍早。　润泽说 道可道之墨子 · MZ011</div>
+</div>
+</body>
+</html>
