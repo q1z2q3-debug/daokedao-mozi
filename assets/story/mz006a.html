@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 辞过 · 论式图</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 论式图　MOZI</div>
+    <h1>辞过 · 论式图</h1>
+    <div class="sub">MZ006　卷一 立说　论说体｜非史事，为篇内论证之结构</div>
+  </div>
+<div class="meta"><div><b>体</b><span>论说（对举体）</span></div><div><b>段</b><span>六段</span></div><div><b>法</b><span>古法今过，五事对举</span></div><div><b>底本</b><span>孙诒让《墨子间诂》</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>立法：因不足而造物</h2><span class="when">立法</span></div>
+  <div class="scene">
+    <p>先立一条通则：一切器物，皆因「不足」而起。宫室因下湿伤人，衣服因不合人情，饮食因素食分处，舟车因重任不移、远道不至。</p>
+    <p>于是有「圣王之法」：每一事都有一界，界曰「谨此则止」。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「凡费财劳力，不加利者，不为也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>立法</b>「费财劳力不加利者不为」九字，是墨家「节」的总公式；其形不是「节约」，是「不作无利之费」。</div>
+  <div class="src"><b>史源</b>《墨子·辞过》首段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>宫室之法：四足以待，谨此则止</h2><span class="when">例一 宫室</span></div>
+  <div class="scene">
+    <p>室高足以辟润湿，边足以圉风寒，上足以待雪霜雨露，墙高足以别男女之礼——四个「足以」，而后止。</p>
+    <p>故圣王造宫室，「便于身，不以为观乐也」。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「室高足以辟润湿，边足以圉风寒，上足以待雪霜雨露，宫墙之高足以别男女之礼，谨此则止。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>例一</b>四个「足以」，是「够」的标准，不是「少」的标准；墨子反过量的，不反适度。</div>
+  <div class="src"><b>史源</b>《墨子·辞过》首段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>衣服饮食舟车之法：各有一界</h2><span class="when">例二至例四</span></div>
+  <div class="scene">
+    <p>衣：冬练帛之中，轻且暖；夏絺绤之中，轻且凉——谨此则止。</p>
+    <p>食：足以增气充虚、强体适腹而已。</p>
+    <p>舟车：圉轻利，可以任重致远，用财少而利多，故民乐而利之。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「其为食也，足以增气充虚，强体适腹而已矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>例二三四</b>三事同构：先「足」，后「止」；四例并列，法则已不待言。</div>
+  <div class="src"><b>史源</b>《墨子·辞过》第二至四段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>今之主：已足而加</h2><span class="when">反 · 今</span></div>
+  <div class="scene">
+    <p>同一句式五次重复：「然而当今之主则与此异矣。必厚作敛于百姓，暴夺民衣食之财。」</p>
+    <p>宫室要台榭曲直之望、青黄刻镂；衣要锦绣文采靡曼；食要刍豢蒸炙、累百器、前方丈；舟车要饰以文采刻镂；蓄私则拘女累千。</p>
+    <p>注意：今之主非不知足，是「皆已具矣」之后仍要加——过不在不足，在已足而加。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「冬则轻暖，夏则轻凊，皆已具矣，必厚作敛于百姓，暴夺民衣食之财。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>反</b>五组对举，句式全同；读到第三组，已知后两组必如何说——结构本身即是论证。</div>
+  <div class="src"><b>史源</b>《墨子·辞过》第五段以下</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>算账：谁在付这一笔</h2><span class="when">验 · 民</span></div>
+  <div class="scene">
+    <p>女子废其纺织而修文采，故民寒；男子离其耕稼而修刻镂，故民饥。</p>
+    <p>君蓄私则拘女累千，天下男多无妻、女多无夫。</p>
+    <p>五事之过，最后一律落在民身上：寒、饥、疾、苦——而「君不察」。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「女子废其纺织而修文采，故民寒；男子离其耕稼而修刻镂，故民饥。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>验</b>墨子论奢，不从道德说，从「谁在付账」说；此四字「君不察」，正是账已由民付而君不知。</div>
+  <div class="src"><b>史源</b>《墨子·辞过》末段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>收：欲治而恶乱，则不可不节</h2><span class="when">结</span></div>
+  <div class="scene">
+    <p>五事之后，各以一句收束：「当为宫室不可不节」「当为衣服不可不节」……</p>
+    <p>末以「君实欲天下之治而恶其乱也」作前提：若真想治，则节不是道德要求，是治的必要条件。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「君实欲天下之治而恶其乱也，当为宫室不可不节。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>结</b>把「节」挂到「治」上：不是为了俭德，是为了不乱。</div>
+  <div class="src"><b>史源</b>《墨子·辞过》末句</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 六段之序</div><div class="tl-track"><div class="tl-item"><em>立法</em><span>不加利者不为</span></div><div class="tl-item"><em>宫室</em><span>四足以待</span></div><div class="tl-item"><em>衣食舟车</em><span>各有一界</span></div><div class="tl-item"><em>今之主</em><span>已足而加</span></div><div class="tl-item"><em>算账</em><span>民寒民饥</span></div><div class="tl-item"><em>收</em><span>不可不节</span></div></div></div>
+<div class="after"><b>余波</b><p>此图所标「立法—四例—反—算账—结」，非墨子自标，乃本书依篇内文气追标。全篇以「同一句式重复五次」为骨：读者读到第三组即知后两组之说，此种「可预期」本身即论证——它让人相信这不是五个偶例，而是一条法则的五次证明。</p></div>
+<div class="howto"><b>读法</b><ol><li>先看总公式：费财劳力不加利者不为——其形是「不作无利之费」，非「少用」。</li><li>再看四个「足以」：这是「够」的标准，不是「少」的标准。</li><li>三看今之主：不是不知足，是「皆已具矣」仍要加——过在已足而加。</li><li>四看算账段：五事之过最后都落在民之寒饥，故墨子论奢从「谁付账」说。</li><li>五看末句：节不是俭德，是治的条件。</li></ol></div>
+  <div class="foot">本书按：辞过一篇，罪物不罪人；其律宜施于君，不宜施于民。　润泽说 道可道之墨子 · MZ006</div>
+</div>
+</body>
+</html>

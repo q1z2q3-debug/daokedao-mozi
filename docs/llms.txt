@@ -27,15 +27,16 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-mozi/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-mozi/main/book/ascii/MZ001.md … MZ053.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-mozi/book.html
-- 版本：v0.1.5；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.1.6；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
 
-### 卷一（5 章）
+### 卷一（6 章）
 
 - MZ001 卷一·亲士— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-mozi/main/book/ascii/MZ001.md
 - MZ002 卷一·修身— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-mozi/main/book/ascii/MZ002.md
 - MZ003 卷一·所染— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-mozi/main/book/ascii/MZ003.md
 - MZ004 卷一·法仪— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-mozi/main/book/ascii/MZ004.md
-- MZ005 七患— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-mozi/main/book/ascii/MZ005.md
+- MZ005 卷一·七患— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-mozi/main/book/ascii/MZ005.md
+- MZ006 辞过— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-mozi/main/book/ascii/MZ006.md
