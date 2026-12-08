@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 尚同下 · 论式图</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 论式图　MOZI</div>
+    <h1>尚同下 · 论式图</h1>
+    <div class="sub">MZ013　卷二 尚贤尚同　论说体｜非史事，为篇内论证之结构</div>
+  </div>
+<div class="meta"><div><b>体</b><span>论说（三篇异本·下篇）</span></div><div><b>段</b><span>六段</span></div><div><b>补</b><span>同之双向</span></div><div><b>底本</b><span>孙诒让《墨子间诂》</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>纲：得情则治，不得则乱</h2><span class="when">纲</span></div>
+  <div class="scene">
+    <p>中篇留一漏：「上之所是，下亦是之」——是非之准由谁定？若只由在上者定，则「同」即是压，压即是「上下相贼」。</p>
+    <p>下篇补之，只一句：「上之为政，得下之情则治，不得下之情则乱。」</p>
+    <p>「情」不是「意见」，是「实情」：民之利病、狱之曲直、吏之贤不肖。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「上之为政，得下之情则治，不得下之情则乱。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>纲</b>把「同」从「意志之合」改成「信息之通」：无信息，所谓「同」只是上之独断。</div>
+  <div class="src"><b>史源</b>《墨子·尚同下》首段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>通道：下情上达，上德下布</h2><span class="when">通道</span></div>
+  <div class="scene">
+    <p>一上一下，两句对举：下情得以上达，上德得以下布。</p>
+    <p>只上达而下不布，则民不知上所欲，政令不能行。</p>
+    <p>只下布而上不达，则上不知民所苦，政令必乖。两通道，缺一即断。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「使下情得以上达，上德得以下布。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>通道</b>「同」须两条道：一条使情上来，一条使意下去——单道之同，是壅蔽。</div>
+  <div class="src"><b>史源</b>《墨子·尚同下》第二段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>规模：治天下若治一家</h2><span class="when">规模</span></div>
+  <div class="scene">
+    <p>「治天下之国若治一家，使天下之民若使一夫。」</p>
+    <p>其利在破除「大小之隔」：不以「天下太大」为辞而废治。</p>
+    <p>其险在以「家」的规模想象「天下」：家可齐之以情，天下须齐之以制。墨子此处过信「同」的效力，把「规模」看轻了。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「故治天下之国若治一家，使天下之民若使一夫。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>规模</b>气魄与险处并存：此语近于纵横家之夸，本书两存而不偏取。</div>
+  <div class="src"><b>史源</b>《墨子·尚同下》第三段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>界限：上同而不下比</h2><span class="when">界</span></div>
+  <div class="scene">
+    <p>六字立界：「上同而不下比」——同于公义，不比于私党。</p>
+    <p>若无此六字，「尚同」即为「结党」之别名。</p>
+    <p>「比」取「比周」之义，与《论语》「君子周而不比」同用一字。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「夫唯上同而不下比者，此上之所赏而下之所誉也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>界</b>墨者自知其说之险而自设其界；有此六字，尚同不与结党同科。</div>
+  <div class="src"><b>史源</b>《墨子·尚同下》第四段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>双柄：赏／誉、罚／毁</h2><span class="when">双柄</span></div>
+  <div class="scene">
+    <p>赏罚为官司之柄，誉毁为舆论之柄；墨子以二者并举。</p>
+    <p>见其知「治」须兼及「人心之向」，不止于政令之行。</p>
+    <p>此为下篇之细目，亦为「同」落到日常之一端。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「此上之所赏而下之所誉也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>双柄</b>官司之柄在上，舆论之柄在下；二柄合，则「同」不待督责而成。</div>
+  <div class="src"><b>史源</b>《墨子·尚同下》末段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>缺：补「情」而未补「准」</h2><span class="when">缺</span></div>
+  <div class="scene">
+    <p>三篇合观：上篇立制、中篇立制之的、下篇立制之通——制、的、通三层俱备。</p>
+    <p>而三篇之病亦俱在：「义之准由谁定」，下篇只补了「情」，未补「准」。</p>
+    <p>墨家最终把这个「准」交给了「天」——故《尚同》之后必读《天志》。此非偶然之阙，是结构性安排。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「何以知其然也？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>缺</b>一处未补，正是下一组文章的入口；尚同三篇之末，即天志三篇之首。</div>
+  <div class="src"><b>史源</b>《墨子·尚同下》全篇</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 六段之序</div><div class="tl-track"><div class="tl-item"><em>纲</em><span>得下之情则治</span></div><div class="tl-item"><em>通道</em><span>情上达·德下布</span></div><div class="tl-item"><em>规模</em><span>治天下若治一家</span></div><div class="tl-item"><em>界</em><span>上同而不下比</span></div><div class="tl-item"><em>双柄</em><span>赏誉罚毁</span></div><div class="tl-item"><em>缺</em><span>准由谁定</span></div></div></div>
+<div class="after"><b>余波</b><p>卷二至此全毕。尚贤三篇论「谁配在位」，尚同三篇论「在位者为谁、如何同义」；六篇合读，是墨家「选人—同义」的完整一环。而其未完成处亦明：同有通道，缺一「谁定是非」之答——此答在卷四《天志》。</p></div>
+<div class="howto"><b>读法</b><ol><li>先看「得下之情」四字：情不是意见，是实情。</li><li>再看两条通道：只上达或只下布，皆断。</li><li>三看「治天下若治一家」：气魄在此，险亦在此。</li><li>四看「上同而不下比」：六字是界石，无此则尚同即结党。</li><li>五看「缺准」：一处未补，正是《天志》三篇的入口。</li></ol></div>
+  <div class="foot">本书按：下篇补「情」而未补「准」；「治天下若治一家」疑为后学增饰以张其说，而其义仍属墨家。　润泽说 道可道之墨子 · MZ013</div>
+</div>
+</body>
+</html>
