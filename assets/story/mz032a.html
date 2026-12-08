@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 经上 · 条目图</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 条目图　MOZI</div>
+    <h1>经上 · 条目图</h1>
+    <div class="sub">MZ032　卷五 墨经名辩　经（条目之体）｜非史事，为篇内概念之结构</div>
+  </div>
+<div class="meta"><div><b>体</b><span>经（条目之体·约百条）</span></div><div><b>段</b><span>四类：名理·数理·物理·伦理</span></div><div><b>式</b><span>标目在前，释文在后</span></div><div><b>底本</b><span>孙诒让《墨子间诂》</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>首条：故，所得而后成也</h2><span class="when">一 · 名理</span></div>
+  <div class="scene">
+    <p>「故」冠首，为「因果」之定义：得其所以然而后成。</p>
+    <p>一条一句，无例证，无引申——此为「经」之体。</p>
+    <p>以「因果」居首，见其「世界可解」之信念。</p>
+    <div class="dlg"><span class="who">经</span><span class="say">「故，所得而后成也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>首条</b>置于全书之冠：一切「成」，皆有其「所得」——墨家理性主义之根。</div>
+  <div class="src"><b>史源</b>《墨子·经上》第一条</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>体与端：部分、点、体</h2><span class="when">二 · 名理</span></div>
+  <div class="scene">
+    <p>「体，分于兼也」——部分由全体分出；「兼」即全体。</p>
+    <p>「端，体之无厚而最前者也」——点，无厚而最前。</p>
+    <p>「厚，有所大也」——体积。端无厚，厚有所大，二者相对。</p>
+    <div class="dlg"><span class="who">经</span><span class="say">「体，分于兼也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>体端</b>「兼」字一面为「全体」，一面为「兼爱」——墨家名学与伦理学在此暗合。</div>
+  <div class="src"><b>史源</b>《墨子·经上》第二、三条</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>形数：平、直、圜、方、穷</h2><span class="when">三 · 数理</span></div>
+  <div class="scene">
+    <p>「平，同高也」「直，参也」——以点验线。</p>
+    <p>「圜，一中同长也」「方，柱隅四权也」——以构造定义形。</p>
+    <p>「穷，或不容尺，有穷；莫不容尺，无穷也」——以操作定无穷。</p>
+    <div class="dlg"><span class="who">经</span><span class="say">「圜，一中同长也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>形数</b>定义即构造，构造即可验——此为《墨子》中最「现代」的一组条目。</div>
+  <div class="src"><b>史源</b>《墨子·经上》第五至九条</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>时空：久弥异时，宇弥异所</h2><span class="when">四 · 物理</span></div>
+  <div class="scene">
+    <p>「久，弥异时也」——时间遍含一切不同的时刻。</p>
+    <p>「宇，弥异所也」——空间遍含一切不同的处所。</p>
+    <p>以「弥」一字，把时空定为「容器」——古代中国少见的容器式时空观。</p>
+    <div class="dlg"><span class="who">经</span><span class="say">「久，弥异时也。宇，弥异所也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>时空</b>不为「感觉之流」，而为「一切之遍含」：客观时空之观念。</div>
+  <div class="src"><b>史源</b>《墨子·经上》第十、十一条</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>同异：四同四异</h2><span class="when">五 · 名理</span></div>
+  <div class="scene">
+    <p>「同，异而俱于之一也」——同不是「一样」，是「在某一点上相合」。</p>
+    <p>同四目：重同、体同、合同、类同。</p>
+    <p>异四目：二异、不体、不合、不类——一一相对。此为战国名学之精。</p>
+    <div class="dlg"><span class="who">经</span><span class="say">「同，异而俱于之一也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>同异</b>与名家「合同异」正相反：墨家分同异，名家合同异——战国名学两大阵营之根本分歧。</div>
+  <div class="src"><b>史源</b>《墨子·经上》同异诸条</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>伦理：仁体爱，义利也，利害以喜恶</h2><span class="when">六 · 伦理</span></div>
+  <div class="scene">
+    <p>「仁，体爱也」——体而行爱；「义，利也」——义即利。</p>
+    <p>「利，所得而喜也」「害，所得而恶也」——以喜恶定利害。</p>
+    <p>「礼，敬也」——墨子不废礼，惟以敬为本，所非者「繁饰」之礼。</p>
+    <div class="dlg"><span class="who">经</span><span class="say">「义，利也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>伦理</b>以「喜」「恶」定利害，把墨家之「利」从外在之益，拉到内心之喜。</div>
+  <div class="src"><b>史源</b>《墨子·经上》伦理诸条</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 六段之序</div><div class="tl-track"><div class="tl-item"><em>故</em><span>因果之始</span></div><div class="tl-item"><em>体</em><span>分于兼</span></div><div class="tl-item"><em>形数</em><span>一中同长</span></div><div class="tl-item"><em>时空</em><span>久与宇</span></div><div class="tl-item"><em>同异</em><span>四同四异</span></div><div class="tl-item"><em>伦理</em><span>义即利</span></div></div></div>
+<div class="after"><b>余波</b><p>此图与他格之论式图不同：论式图取其论证之序，条目图取其概念之纲。读《经上》当知：它不辩，它界定；界定之后，方可辩——《大取》《小取》即其辩法。</p></div>
+<div class="howto"><b>读法</b><ol><li>先看首条：故为因果之始，全篇之序由此立。</li><li>再看体与端：部分、点、体三者之分。</li><li>三看形数：「一中同长」——定义即构造。</li><li>四看时空：「弥异时」「弥异所」。</li><li>五看同异四同四异，再看伦理诸条。</li></ol></div>
+  <div class="foot">本书按：本篇为墨经六篇之首，体为条目，与论说诸篇绝异；六篇当为墨家后学所辑，非墨子亲笔；「圜，一中同长」与欧几里得定义同义而无传承之迹，本书只标「同归」，不断「同源」。　润泽说 道可道之墨子 · MZ032</div>
+</div>
+</body>
+</html>
