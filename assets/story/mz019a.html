@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 非攻下 · 论式图</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 论式图　MOZI</div>
+    <h1>非攻下 · 论式图</h1>
+    <div class="sub">MZ019　卷三 兼爱非攻　论说体（答难·辨类）｜非史事，为篇内论证之结构</div>
+  </div>
+<div class="meta"><div><b>体</b><span>论说（三篇异本·下篇）</span></div><div><b>段</b><span>六段</span></div><div><b>法</b><span>辨类先于论事</span></div><div><b>底本</b><span>孙诒让《墨子间诂》</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>背景：圣王既没，诸侯力正</h2><span class="when">背景</span></div>
+  <div class="scene">
+    <p>「今逮至昔者三代圣王既没，天下失义，诸侯力正。」</p>
+    <p>「力正」，以力相征——此为下篇之世：义无所准，故以力为正。</p>
+    <p>墨子之辨，正为此世而立。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「今逮至昔者三代圣王既没，天下失义，诸侯力正。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>背景</b>义无准之世，则「攻」皆自称有「义」——故必须先辨其名。</div>
+  <div class="src"><b>史源</b>《墨子·非攻下》首段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>难：好攻伐之君饰其说</h2><span class="when">难</span></div>
+  <div class="scene">
+    <p>好战之君不硬顶，而粉饰其说以非难墨子：「以攻伐之为不义，非利物与？」</p>
+    <p>再以三代圣王为质：禹征有苗，汤伐桀，武王伐纣——三位都动了兵，却都立为圣王。</p>
+    <p>此为墨子最难的一关：你说攻战不义，可你最推崇的圣王都打过仗。</p>
+    <div class="dlg"><span class="who">好攻伐之君</span><span class="say">「昔者禹征有苗，汤伐桀，武王伐纣，此皆立为圣王，是何故也？」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>难</b>墨子所对者不是「好战」，是「为战找理由」——「饰」字最要紧。</div>
+  <div class="src"><b>史源</b>《墨子·非攻下》第二段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>辨类：子未察吾言之类</h2><span class="when">辨类 · 本</span></div>
+  <div class="scene">
+    <p>墨子不先答「禹汤武是否义」，先答「你把他们归错了类」：</p>
+    <p>「子未察吾言之类，未明其故者也。」</p>
+    <p>「类」为墨家逻辑的核心术语（见《经上》《大取》）：不辨其类，则论必乱。名不正，则事不清。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「子未察吾言之类，未明其故者也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>辨类</b>此为论辩之要：先正名，后论事；若不先辨类，一切争论皆成「各说各话」。</div>
+  <div class="src"><b>史源</b>《墨子·非攻下》第三段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>分：彼非所谓攻，所谓诛也</h2><span class="when">分 · 断</span></div>
+  <div class="scene">
+    <p>「攻」者，伐无罪之国，利其土地、贪其宝器——是「亏人自利」。</p>
+    <p>「诛」者，讨有罪之君，除民之害——是「兴利除害」。</p>
+    <p>二句一断：「彼非所谓攻，所谓诛也。」此一句，为「非攻」说的界石。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「彼非所谓攻，所谓诛也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>分</b>此一分把「非攻」从「反对一切战争」改成「反对不义之战」：墨子不是和平主义者，是有原则的干预论者。</div>
+  <div class="src"><b>史源</b>《墨子·非攻下》第四段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>别之两准：对象与目的</h2><span class="when">辨 · 两准</span></div>
+  <div class="scene">
+    <p>一在对象：有罪／无罪。二在目的：自利／除害。</p>
+    <p>若只以「有无罪」别之，则「有罪者」可任意伐。</p>
+    <p>若只以「目的」别之，则「自认为除害」者皆可伐。故二者须并。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「诛者，讨有罪也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>两准</b>此分是必要的，但不是充分的——「谁来判断」之制，墨子未及，此为本书所标之漏。</div>
+  <div class="src"><b>史源</b>《墨子·非攻下》第四段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>设想：同忧同救</h2><span class="when">设想</span></div>
+  <div class="scene">
+    <p>「今若有能信效先利天下诸侯者」——「先利」二字极重：先与人利，人乃信我。</p>
+    <p>「大国之不义也，则同忧之；大国之攻小国也，则同救之。」</p>
+    <p>此为「集体安全」之雏形，亦为「非攻」的积极版：不只不攻，且救被攻者。此段疑为后学增饰，而其义不可废。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「大国之不义也，则同忧之；大国之攻小国也，则同救之。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>设想</b>其核心难题有二：谁判「不义」，谁组「同救」——墨子未答，而方向两千年后犹有人行。</div>
+  <div class="src"><b>史源</b>《墨子·非攻下》末段</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 六段之序</div><div class="tl-track"><div class="tl-item"><em>背景</em><span>天下失义</span></div><div class="tl-item"><em>难</em><span>禹汤武皆征伐</span></div><div class="tl-item"><em>辨类</em><span>子未察其类</span></div><div class="tl-item"><em>分</em><span>攻／诛</span></div><div class="tl-item"><em>两准</em><span>对象与目的</span></div><div class="tl-item"><em>设想</em><span>同忧同救</span></div></div></div>
+<div class="after"><b>余波</b><p>卷三至此全毕。三篇之序：上篇立义（亏人之量），中篇算利（四笔账），下篇辨类（攻诛之分）。此一分，使「非攻」可与「法先王」并存，亦使《墨子》后十一篇守城之技得以安顿——不许攻人，则须能自守；能守，则攻者无所利。此为全书结构之关键，读者不可轻轻放过。</p></div>
+<div class="howto"><b>读法</b><ol><li>先看「饰其说」三字：墨子所对的是「为战找理由」。</li><li>再看「子未察吾言之类」：先正名，后论事。</li><li>三看攻诛之分：对象（有罪无罪）与目的（自利除害），二者须并。</li><li>四看「同忧同救」：非攻须有「救」以配之——此其积极版。</li><li>五看全书结构：既不许攻，则须能守，故有城守十一篇。</li></ol></div>
+  <div class="foot">本书按：「攻／诛」之分，为全书最要紧的一分；后世多以「和平主义」目墨，实为误解。　润泽说 道可道之墨子 · MZ019</div>
+</div>
+</body>
+</html>
