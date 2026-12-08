@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 经下 · 条目图</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 条目图　MOZI</div>
+    <h1>经下 · 条目图</h1>
+    <div class="sub">MZ033　卷五 墨经名辩　经（每条末系「说在」）｜非史事，为篇内论证之索引</div>
+  </div>
+<div class="meta"><div><b>体</b><span>经（条目之体·约八十条）</span></div><div><b>式</b><span>正文给断，末句「说在」给据</span></div><div><b>类</b><span>辩·光学·力学·范畴·名理</span></div><div><b>底本</b><span>孙诒让《墨子间诂》</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>体例之变：每条末系「说在」</h2><span class="when">一 · 式</span></div>
+  <div class="scene">
+    <p>《经上》是词典；《经下》是词典＋论证索引。</p>
+    <p>「说在X」，即「此条之所以成立，靠X」——读者循此去《经说下》查详。</p>
+    <p>正文给结论，末句给「到哪里查证」，此为一种极工程的编排。</p>
+    <div class="dlg"><span class="who">经</span><span class="say">「景不徙，说在改为。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>式</b>「说在」不是论证，是「钥匙」——不经《说》，则空指；正因有《说》，乃可开。</div>
+  <div class="src"><b>史源</b>《墨子·经下》通例</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>光学四条：影与像</h2><span class="when">二 · 光学</span></div>
+  <div class="scene">
+    <p>「景不徙，说在改为」——影不移，物改而影随改；一瞬一影皆新影。</p>
+    <p>「临鉴而立，景到，说在寡区」——小孔成像，影倒。</p>
+    <p>「鉴位，景一小而易，一大而正，说在中之外内」「景之小大，说在地正远近」。</p>
+    <div class="dlg"><span class="who">经</span><span class="say">「景不徙，说在改为。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>光学</b>四条连读，即一部「影与像」的小史；其为世界最早之成像记载之一。</div>
+  <div class="src"><b>史源</b>《墨子·经下》光学四条</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>力学一条：均之绝不</h2><span class="when">三 · 力学</span></div>
+  <div class="scene">
+    <p>「均之绝不，说在所均」——悬物平衡与断，系于两端之重。</p>
+    <p>此条文字旧读多异，本书依通行本，标疑。</p>
+    <p>墨家善守城，工技之需，或为此类条目之源。</p>
+    <div class="dlg"><span class="who">经</span><span class="say">「均之绝不，说在所均。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>力学</b>「所均」二字，把「平衡」化为「两端之重」，条件明确，可验。</div>
+  <div class="src"><b>史源</b>《墨子·经下》</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>五行无常胜：四字破定序</h2><span class="when">四 · 范畴</span></div>
+  <div class="scene">
+    <p>「五行无常胜，说在宜」——无固定之相胜，其胜在条件。</p>
+    <p>水多火少则火灭，火多水少则水干——「常胜」只是常，不是必。</p>
+    <p>此与《非命》同一精神：一破「命定」，一破「五行定胜」。</p>
+    <div class="dlg"><span class="who">经</span><span class="say">「五行无常胜，说在宜。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>五行</b>以「宜」破「定序」——以经验破体系，为墨家对宿命式宇宙论之第二次否定。</div>
+  <div class="src"><b>史源</b>《墨子·经下》</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>名理二条：重同与告</h2><span class="when">五 · 名理</span></div>
+  <div class="scene">
+    <p>「知狗而自谓不知犬，过也，说在重」——二名一实，知其一即知其二。</p>
+    <p>「闻所不知若所知，则两知之，说在告」——由已知作类比，可推知未知。</p>
+    <p>「推类之难，说在名之大小」——类推之难，因名有广狭，不可乱推。</p>
+    <div class="dlg"><span class="who">经</span><span class="say">「闻所不知若所知，则两知之，说在告。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>名理</b>「告」为知识传递之论：一「已知」可作一「未知」之桥。</div>
+  <div class="src"><b>史源</b>《墨子·经下》名理诸条</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>阙文二条：不坚白、在或无知</h2><span class="when">六 · 阙</span></div>
+  <div class="scene">
+    <p>「不坚白，说在……」——坚白之辩之残文，「说在」以下有阙。</p>
+    <p>「在，或无知，说在……」——同上，阙文。</p>
+    <p>本书的处理：标为阙文，不强补——与《三辩》同一原则。</p>
+    <div class="dlg"><span class="who">经</span><span class="say">「不坚白，说在……（阙）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>阙</b>二千年来《经下》难读，正因「说在」多成空指——此为索引式写作之通病。</div>
+  <div class="src"><b>史源</b>《墨子·经下》末二条</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 六层之序</div><div class="tl-track"><div class="tl-item"><em>式</em><span>说在</span></div><div class="tl-item"><em>光学</em><span>影与像</span></div><div class="tl-item"><em>力学</em><span>所均</span></div><div class="tl-item"><em>范畴</em><span>宜</span></div><div class="tl-item"><em>名理</em><span>重与告</span></div><div class="tl-item"><em>阙</em><span>不强补</span></div></div></div>
+<div class="after"><b>余波</b><p>此图与经上图同体而异式：经上只有界，经下界后加「据」。读《经下》，先读其末句——「说在」二字，是全篇的钥匙。</p></div>
+<div class="howto"><b>读法</b><ol><li>先明「说在」之义：正文断，末句指。</li><li>再看光学四条：影不移、像倒、一小一大。</li><li>三看「均之绝不」：平衡系于所均。</li><li>四看「五行无常胜」：以宜破定序。</li><li>五看名理与阙文：重同、告、推类，及二条阙文。</li></ol></div>
+  <div class="foot">本书按：本篇与《经上》同体，每条末系「说在」，为经说分工已成之证；光学四条当出于守城工技之实践，非纯思辨；「五行无常胜」四字，为墨家对定序宇宙论最干净之否定；末二条为阙文，不强补。　润泽说 道可道之墨子 · MZ033</div>
+</div>
+</body>
+</html>
