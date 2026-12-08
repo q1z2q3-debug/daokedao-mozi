@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-mozi/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-mozi/main/book/ascii/MZ001.md … MZ053.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-mozi/book.html
-- 版本：v0.1.15；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.1.16；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
@@ -51,7 +51,8 @@
 - MZ012 卷二·尚同中— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-mozi/main/book/ascii/MZ012.md
 - MZ013 卷二·尚同下— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-mozi/main/book/ascii/MZ013.md
 
-### 卷三（2 章）
+### 卷三（3 章）
 
 - MZ014 卷三·兼爱上— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-mozi/main/book/ascii/MZ014.md
-- MZ015 兼爱中— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-mozi/main/book/ascii/MZ015.md
+- MZ015 卷三·兼爱中— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-mozi/main/book/ascii/MZ015.md
+- MZ016 兼爱下— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-mozi/main/book/ascii/MZ016.md
