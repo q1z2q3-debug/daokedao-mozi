@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 小取 · 辩法图</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 辩法图　MOZI</div>
+    <h1>小取 · 辩法图</h1>
+    <div class="sub">MZ037　卷五 墨经名辩　辩学之纲｜非史事，为篇内论证方法之结构</div>
+  </div>
+<div class="meta"><div><b>体</b><span>论（辩学总纲）</span></div><div><b>序</b><span>辩之六用</span></div><div><b>法</b><span>或·假·效·辟·侔·援·推</span></div><div><b>戒</b><span>四法之四败</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>辩之六用：无一是「胜人」</h2><span class="when">一 · 用</span></div>
+  <div class="scene">
+    <p>明是非之分、审治乱之纪、明同异之处、察名实之理、处利害、决嫌疑。</p>
+    <p>六「以」并列，前三为「知」，后三为「行」。</p>
+    <p>六者皆是「决疑」，无一句「胜人之口」。</p>
+    <div class="dlg"><span class="who">墨</span><span class="say">「夫辩者，将以明是非之分，审治乱之纪。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>用</b>辩不是「打赢」，是「弄清」——此为墨家辩学之底色。</div>
+  <div class="src"><b>史源</b>《墨子·小取》开篇</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>或、假：或然与反事实</h2><span class="when">二 · 法一</span></div>
+  <div class="scene">
+    <p>「或也者，不尽也」——未必尽然。</p>
+    <p>「假者，今不然也」——如今未如此。</p>
+    <p>一为「可能判断」，一为「反事实假设」，皆辨者之基本辞。</p>
+    <div class="dlg"><span class="who">墨</span><span class="say">「或也者，不尽也。假者，今不然也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>或假</b>先说「未必」，再说「假如」：一切推论，皆须先辨其「模态」。</div>
+  <div class="src"><b>史源</b>《墨子·小取》</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>效：为之法也</h2><span class="when">三 · 法二</span></div>
+  <div class="scene">
+    <p>「效者，为之法也」——立一标准。</p>
+    <p>「中效则是也，不中效则非也」——合标准为是，不合为非。</p>
+    <p>此为中国「演绎」思想之最早表述之一：先立法，后判例。</p>
+    <div class="dlg"><span class="who">墨</span><span class="say">「故中效，则是也；不中效，则非也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>效</b>无「法」则是非无据；有「法」则是非可判——而法须先立，不可临时。</div>
+  <div class="src"><b>史源</b>《墨子·小取》</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>辟、侔：举他物，比辞俱行</h2><span class="when">四 · 法三</span></div>
+  <div class="scene">
+    <p>「辟也者，举他物而以明之也」——比喻论证。</p>
+    <p>「侔也者，比辞而俱行也」——平行类比。</p>
+    <p>二法最易动人，亦最易「以彼乱此」。</p>
+    <div class="dlg"><span class="who">墨</span><span class="say">「辟也者，举他物而以明之也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>辟侔</b>「举他物」是「明」，不是「证」——喻可通其意，不可代其理。</div>
+  <div class="src"><b>史源</b>《墨子·小取》</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>援、推：子然，我奚独不然</h2><span class="when">五 · 法四</span></div>
+  <div class="scene">
+    <p>「援」——你既然如此，我何以独不可如此：援例。</p>
+    <p>「推」——以「所不取」之同于「所取」者予之：类推。</p>
+    <p>推之成立靠「同」，推之失败亦在「同」：此为一切类推之生死线。</p>
+    <div class="dlg"><span class="who">墨</span><span class="say">「子然，我奚独不可以然也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>援推</b>「同」须审——若同可随意定，则推可推出一切。</div>
+  <div class="src"><b>史源</b>《墨子·小取》</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>四败：行而异，转而危，远而失，流而离本</h2><span class="when">六 · 限</span></div>
+  <div class="scene">
+    <p>行而异——法一施行即因事而异，喻变为饰。</p>
+    <p>转而危——法一转折即出偏，例变为诡。</p>
+    <p>远而失／流而离本：推远失据，顺流无度。</p>
+    <p>末以「言多方、殊类、异故，不可偏观」为总戒。</p>
+    <div class="dlg"><span class="who">墨</span><span class="say">「则不可不审也。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>限</b>给了六把刀，又立刻告诉你这四把最易伤手——此为工具之自觉。</div>
+  <div class="src"><b>史源</b>《墨子·小取》末段</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 六段之序</div><div class="tl-track"><div class="tl-item"><em>用</em><span>六用</span></div><div class="tl-item"><em>或假</em><span>模态</span></div><div class="tl-item"><em>效</em><span>立法</span></div><div class="tl-item"><em>辟侔</em><span>喻与并</span></div><div class="tl-item"><em>援推</em><span>例与推</span></div><div class="tl-item"><em>限</em><span>四败</span></div></div></div>
+<div class="after"><b>余波</b><p>读《小取》，先读开篇六「以」——那是「辩」的用途；再读末段「四败」——那是「辩」的危险。中间六法，皆是器；器有用法，亦有败法。</p></div>
+<div class="howto"><b>读法</b><ol><li>先读六用：辩以明，不以胜。</li><li>再看或、假：先辨模态。</li><li>三看「效」：立法而后判例。</li><li>四看辟、侔：喻可通意，不可代证。</li><li>五看援、推与四败：同须审，法有副作用。</li></ol></div>
+  <div class="foot">本书按：本篇为墨家辩学总纲，与《大取》为姊妹篇；六用无「胜」字，见其辩学之伦理底色；「效」为演绎之雏形；末段「四败」为一部方法论以方法之败作结，为中国古代工具理性之自限。　润泽说 道可道之墨子 · MZ037</div>
+</div>
+</body>
+</html>
