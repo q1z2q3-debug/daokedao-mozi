@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 经说下 · 说体图</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 说体图　MOZI</div>
+    <h1>经说下 · 说体图</h1>
+    <div class="sub">MZ035　卷五 墨经名辩　说（以喻释理，文献多阙）｜非史事，为篇内物学之结构</div>
+  </div>
+<div class="meta"><div><b>体</b><span>说（注疏之体·文多残阙）</span></div><div><b>式</b><span>标目在前，释文在后</span></div><div><b>可读</b><span>景、鉴二条</span></div><div><b>底本</b><span>孙诒让《墨子间诂》</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>光影：光若射，蔽光成像</h2><span class="when">一 · 光</span></div>
+  <div class="scene">
+    <p>「光之人，煦若射」——光之及物，如箭之直射。</p>
+    <p>「足蔽下光，故成景于上；首蔽上光，故成景于下」——影倒之机制。</p>
+    <p>不是影自己倒，是光直行、被遮则断，断处成像，上下相易。</p>
+    <div class="dlg"><span class="who">说</span><span class="say">「光之人，煦若射。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>光</b>一个比喻开出整门学问：光一旦「有方向」，则直行、被遮、相交、成像，皆可推。</div>
+  <div class="src"><b>史源</b>《墨子·经说下》景条</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>镜象：近中则大，远中则小</h2><span class="when">二 · 镜</span></div>
+  <div class="scene">
+    <p>「鉴者近中，则所鉴大，景亦大；远中，则所鉴小，景亦小」。</p>
+    <p>此与《经下》「鉴位，景一小而易，一大而正」相配：一经一说，一断一释。</p>
+    <p>「中」为条件，「大／小」为结果——一条件变，结果随变，此为变量之意识。</p>
+    <div class="dlg"><span class="who">说</span><span class="say">「近中则景大，远中则景小。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>镜</b>「可调」二字，即技术之始：有「中」为界，乃能以「近远」调其大小。</div>
+  <div class="src"><b>史源</b>《墨子·经说下》鉴条</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>五行、推类、假：皆残</h2><span class="when">三 · 残</span></div>
+  <div class="scene">
+    <p>「五行：五合而……」文阙。</p>
+    <p>「推类」条只存「名之大小」四字。</p>
+    <p>「假」「知狗」「闻」「止」诸条，皆只存数字，不成句。</p>
+    <div class="dlg"><span class="who">说</span><span class="say">「五行：五合而……（阙）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>残</b>五千言中只余数条可读：见其存者，不补其亡者——此为读《经说》之唯一稳妥法。</div>
+  <div class="src"><b>史源</b>《墨子·经说下》残条</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>残非本然：体例之整，证其曾成体系</h2><span class="when">四 · 证</span></div>
+  <div class="scene">
+    <p>一经一说，一条一释，对应严整。</p>
+    <p>若本来即残句，则不会有此种对应。</p>
+    <p>正因对应严整，乃知所失者多，所存者少——残非其本然，乃传抄之失。</p>
+    <div class="dlg"><span class="who">说</span><span class="say">「（据体例推其原本）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>证</b>「残」不是「本来如此」，而是「传抄之失」：此为读一切残篇之通则。</div>
+  <div class="src"><b>史源</b>本书按语</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>与《经说上》分工：上说详名，下说详物</h2><span class="when">五 · 别</span></div>
+  <div class="scene">
+    <p>上说详于「故」「同异」——名学。</p>
+    <p>下说详于「景」「鉴」——物学。</p>
+    <p>二篇并列，共成经说四篇；其文之残，下甚于上。</p>
+    <div class="dlg"><span class="who">说</span><span class="say">「（经说上下对举）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>别</b>一为名学，一为物学：墨家曾有一支「专门之学」，其分科已至此。</div>
+  <div class="src"><b>史源</b>《墨子》经说四篇</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>与后世比：沈括「中间有碍」同一路数</h2><span class="when">六 · 承</span></div>
+  <div class="scene">
+    <p>沈括记「阳燧照物皆倒，中间有碍故也」。</p>
+    <p>其「碍」即墨家之「蔽」；其「机制解释」之路数相同。</p>
+    <p>一在战国，一在北宋——相隔千余年，同一问法。</p>
+    <div class="dlg"><span class="who">说</span><span class="say">「（与《梦溪笔谈》对看）」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>承</b>墨家之光学虽残，其「问机制」的路数，千余年后仍有人走。</div>
+  <div class="src"><b>史源</b>本书按语</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 六层之序</div><div class="tl-track"><div class="tl-item"><em>体</em><span>经与说</span></div><div class="tl-item"><em>光</em><span>若射</span></div><div class="tl-item"><em>镜</em><span>近中远中</span></div><div class="tl-item"><em>残</em><span>标阙</span></div><div class="tl-item"><em>证</em><span>残非本然</span></div><div class="tl-item"><em>承</em><span>问机制</span></div></div></div>
+<div class="after"><b>余波</b><p>此篇与他格最不同处，在「残」。可读者只景、鉴二条，而此二条极精：一条说光怎么走，一条说像怎么变。读残篇之法：见其存者，不补其亡者。</p></div>
+<div class="howto"><b>读法</b><ol><li>先读「光若射」：光有方向。</li><li>再读「足蔽下光」：影倒之机制。</li><li>三读「近中则景大」：条件与结果。</li><li>四看诸条之残：一律标阙。</li><li>五看体例之整：残非本然，乃传抄之失。</li></ol></div>
+  <div class="foot">本书按：本篇为《经下》之释，文残甚于上篇；「光之人，煦若射」为世界最早之光线直行表述之一，「蔽光成像」为影倒之机制解释而非现象复述；五行以下诸条皆残，一律标阙，不强补。　润泽说 道可道之墨子 · MZ035</div>
+</div>
+</body>
+</html>
