@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 所染 · 论式图</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 论式图　MOZI</div>
+    <h1>所染 · 论式图</h1>
+    <div class="sub">MZ003　卷一 立说　论说体｜非史事，为篇内论证之结构</div>
+  </div>
+<div class="meta"><div><b>体</b><span>论说（名单体）</span></div><div><b>段</b><span>六段</span></div><div><b>法</b><span>排比代论证</span></div><div><b>底本</b><span>孙诒让《墨子间诂》</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>起喻：见染丝者而叹</h2><span class="when">起喻</span></div>
+  <div class="scene">
+    <p>全篇不发议论，先写一景：墨子见染丝之人，因而叹。</p>
+    <p>叹辞三层：染于苍则苍，染于黄则黄；所入者变，其色亦变；五入毕而成五色。</p>
+    <p>三句皆言「色由所入」，不言「丝有本色」——此喻最狠处，在于它取消了「本色」。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「染于苍则苍，染于黄则黄，所入者变，其色亦变。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>起喻</b>一句之喻，胜千言：丝本无色，色全由染。人性之辩，尽在此喻中。</div>
+  <div class="src"><b>史源</b>《墨子·所染》首段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>转：非独染丝，国亦有染</h2><span class="when">转</span></div>
+  <div class="scene">
+    <p>由染丝转到染国，只用一句「非独染丝然也，国亦有染」。</p>
+    <p>此句是全篇枢纽：喻不变，所染之体由丝变为国。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「非独染丝然也，国亦有染。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>转</b>一喻两用，不必重立喻；战国说理文常用的「喻体转移」法。</div>
+  <div class="src"><b>史源</b>《墨子·所染》第二段首</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>正列：四王染当</h2><span class="when">正 · 名单</span></div>
+  <div class="scene">
+    <p>舜、禹、汤、武王，各配二臣。四人皆「所染当」，故「王天下，立为天子，功名蔽天地」。</p>
+    <p>名单不评其人，只列其臣；不说道理，只说结果。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「此四王者，所染当，故王天下，立为天子，功名蔽天地。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>正列</b>四组正例，全用「人—臣—果」三层格式，是可照抄的模板。</div>
+  <div class="src"><b>史源</b>《墨子·所染》第二段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>反列：四王染不当</h2><span class="when">反 · 名单</span></div>
+  <div class="scene">
+    <p>桀、纣、厉王、幽王，亦各配二臣。四人皆「所染不当」，故「国残身死，为天下僇」。</p>
+    <p>正反两组同为四人、同为二臣，格式全对称——这是排比，不是论证。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「此四王者，所染不当，故国残身死，为天下僇。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>反列</b>正反两组同构，读者一见即比；理不说而出。</div>
+  <div class="src"><b>史源</b>《墨子·所染》第三段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>再列：五君染当、六君染不当</h2><span class="when">再列 · 扩围</span></div>
+  <div class="scene">
+    <p>由「王」扩到「君」：齐桓、晋文、楚庄、阖闾、句践，五人染当而霸诸侯。</p>
+    <p>范吉射、中行寅、夫差、智伯瑶、中山尚、宋康，六人染不当而国残身死。</p>
+    <p>六君之中，智伯瑶非无才，其亡在「愎」——愎者，身边无人敢逆。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「此六君者所染不当，故国家残亡，身为刑戮，宗庙破灭，绝无后类。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>扩围</b>由王及君，由古及近；名单愈长，理愈不可驳。</div>
+  <div class="src"><b>史源</b>《墨子·所染》第四、五段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>断：行理性于染当</h2><span class="when">断 · 用</span></div>
+  <div class="scene">
+    <p>全篇只有一句抽象判断：「凡君之所以安者何也？以其行理也。行理性于染当。」</p>
+    <p>由此得出治法：「善为君者，劳于论人，而佚于治事。」</p>
+    <p>把「所染」这件看似交友之事，落到「择人」这件治国之事上。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「行理性于染当。故善为君者，劳于论人，而佚于治事。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>断</b>「行理生于染当」一句，把道德还原为环境；「劳于论人」四字，是全篇落点。</div>
+  <div class="src"><b>史源</b>《墨子·所染》末段</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 六段之序</div><div class="tl-track"><div class="tl-item"><em>起喻</em><span>染丝而叹</span></div><div class="tl-item"><em>转</em><span>国亦有染</span></div><div class="tl-item"><em>正列</em><span>四王染当</span></div><div class="tl-item"><em>反列</em><span>四王不当</span></div><div class="tl-item"><em>扩围</em><span>五君六君</span></div><div class="tl-item"><em>断</em><span>行理性于染当</span></div></div></div>
+<div class="after"><b>余波</b><p>此图所标「起喻—转—正列—反列—扩围—断」，非墨子自标，乃本书依篇内文气追标。全篇无一句推理，只四张名单对列；其说服力不来自论证，而来自「对称」。读者若觉其理甚明，须知此「明」是排比造出来的，不是推出来的——这也正是它可被《吕氏春秋》整篇移植的原因。</p></div>
+<div class="howto"><b>读法</b><ol><li>先看首段之喻：丝本无色，色由所入——此喻已含全部结论。</li><li>再看「非独染丝然也，国亦有染」一句：喻体转移，全篇枢纽。</li><li>三看四组名单的对称：同为四人、同为二臣、正反同构。</li><li>四看「二人」之制：一人为亲，二人为势，同恶则无人相纠。</li><li>五看末段「劳于论人，佚于治事」：把所染落到择人，才是此篇的用处。</li></ol></div>
+  <div class="foot">本书按：所染一篇，说理最浅而服人最深——因为它不辩，只列。　润泽说 道可道之墨子 · MZ003</div>
+</div>
+</body>
+</html>
