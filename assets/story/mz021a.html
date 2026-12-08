@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 节用中 · 论式图</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 论式图　MOZI</div>
+    <h1>节用中 · 论式图</h1>
+    <div class="sub">MZ021　卷四 节用天志　论说体（列条）｜非史事，为篇内论证之结构</div>
+  </div>
+<div class="meta"><div><b>体</b><span>论说（三篇异本·中篇）</span></div><div><b>段</b><span>六段</span></div><div><b>式</b><span>四物同式：未知—弊—作—度—则止</span></div><div><b>底本</b><span>孙诒让《墨子间诂》</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>总法：百工各从事其所能</h2><span class="when">总法</span></div>
+  <div class="scene">
+    <p>「制为节用之法」——不是劝人俭，是立为法：法者有度可依，有司可行。</p>
+    <p>五类工：轮车、鞼匏、陶、冶、梓匠——各做其所能做的。</p>
+    <p>「凡足以奉给民用，则止」——「则止」二字，为中篇之骨。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「凡足以奉给民用，则止。诸加费不加于民利者，圣王弗为。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>总法</b>上篇之原则（加费不加利则弗为）在此落地为「足以…则止」的具体条目。</div>
+  <div class="src"><b>史源</b>《墨子·节用中》首段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>饮食之度：增气充虚，强体适腹</h2><span class="when">四物 · 一</span></div>
+  <div class="scene">
+    <p>古之民未知为饮食时，素食而分处；故圣人教民耕种种植。</p>
+    <p>其为食也，「足以增气充虚、强体适腹而已矣」。</p>
+    <p>四字一组，皆言「够」，不言「美」——此为「度」之语式。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「足以增气充虚、强体适腹而已矣。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>饮食</b>「而已矣」三字，与「则止」同义：够即止，此墨家之「足」。</div>
+  <div class="src"><b>史源</b>《墨子·节用中》第二段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>衣服之度：冬轻且暖，夏轻且凊</h2><span class="when">四物 · 二</span></div>
+  <div class="scene">
+    <p>古之民未知为衣服时，「衣皮带茭」，冬不轻而温，夏不轻而凉——其病在「不便」。</p>
+    <p>为衣服之法：冬以练帛为内衣，夏以葛布为内衣。</p>
+    <p>「谨此则止」——仅此而止；「谨」读为「仅」，此四字凡四见。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「冬则练帛之中，足以为轻且暖；夏则絺绤之中，足以为轻且凊，谨此则止。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>衣服</b>「轻且暖」为度：暖是够，轻是适；二者兼，方为「足」。</div>
+  <div class="src"><b>史源</b>《墨子·节用中》第三段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>宫室之度：四「足以」</h2><span class="when">四物 · 三</span></div>
+  <div class="scene">
+    <p>古之民「就陵阜而居，穴而处下，润湿伤民」——四字为作宫室之因，极实。</p>
+    <p>为宫室之法：室高足以辟润湿，边足以圉风寒，上足以待雪霜雨露，墙高足以别男女之礼。</p>
+    <p>四「足以」，逐层写下、四旁、上、墙——此为全书最工整的一段「建筑标准」。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「室高足以辟润湿，边足以圉风寒，上足以待雪霜雨露，宫墙之高足以别男女之礼，谨此则止。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>宫室</b>墨子虽主节，而于「别男女之礼」仍为度之一：其废者「过礼」，非「礼」本身。</div>
+  <div class="src"><b>史源</b>《墨子·节用中》第四段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>舟车之度：全固轻利，用财少而为利多</h2><span class="when">四物 · 四</span></div>
+  <div class="scene">
+    <p>古之民未知为舟车时，「重任不移，远道不至」——其病在「不通」。</p>
+    <p>为舟车之法：全固轻利，可以任重致远。</p>
+    <p>末一句为全书最简之效益算式：「其为用财少而为利多，是以民乐而利之。」</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「其为用财少而为利多，是以民乐而利之。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>舟车</b>效益 = 利／费：墨子不曰美，不曰固，曰「用财少而为利多」——此为墨家经济学最现代处。</div>
+  <div class="src"><b>史源</b>《墨子·节用中》第五段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">06</span><h2>式：四物一法，读者自明</h2><span class="when">式</span></div>
+  <div class="scene">
+    <p>四物皆同一式：未知之时—其弊—圣王作之—为法之度—则止。</p>
+    <p>读至第四遍，已不需再辩：读者知道「度」是什么了。</p>
+    <p>此为墨家「以结构教学」的极致；其利在可传，其弊在可厌。</p>
+    <div class="dlg"><span class="who">墨子</span><span class="say">「谨此则止。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>式</b>「止」不是禁，是到此为止：墨子的节俭不是苦，是知足——只是他的「足」可算。</div>
+  <div class="src"><b>史源</b>《墨子·节用中》全篇</div>
+</div>
+<div class="tl"><div class="tl-h">一线 · 六段之序</div><div class="tl-track"><div class="tl-item"><em>总法</em><span>足以奉给民用则止</span></div><div class="tl-item"><em>食</em><span>增气充虚</span></div><div class="tl-item"><em>衣</em><span>冬暖夏凊</span></div><div class="tl-item"><em>室</em><span>四足以</span></div><div class="tl-item"><em>车</em><span>用财少为利多</span></div><div class="tl-item"><em>式</em><span>谨此则止</span></div></div></div>
+<div class="after"><b>余波</b><p>此图与上篇图一当对看：上篇立「去无用之费」之原则，中篇立「四物之度」之条目；原则不可行须条目乃行，条目无所本须原则乃正。而「度」一旦偏低，则工艺不进——此为墨家节用说在长期上的隐患，本书不讳。</p></div>
+<div class="howto"><b>读法</b><ol><li>先看「制为节用之法」：是立法，不是劝人。</li><li>再看四物同式：未知—弊—作—度—则止。</li><li>三看四「足以」：宫室一段最工整，下、四旁、上、墙逐层有度。</li><li>四看「谨此则止」：仅此而止，为全篇灵魂。</li><li>五看「用财少而为利多」：效益 = 利／费，墨家最简算式。</li></ol></div>
+  <div class="foot">本书按：四物之度为全书最具体之制度设计；「鞼匏」疑讹，录而不改；「则止」之标准偏低，为长期隐患。　润泽说 道可道之墨子 · MZ021</div>
+</div>
+</body>
+</html>
